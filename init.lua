@@ -1,7 +1,3 @@
--- WARNING: NEOVIM 0.12 IS NOT THE LATEST STABLE RELEASE.
--- IT MEANS THAT THERE IS A CHANCE SOME PLUGINS MIGHT DROP SUPPORTING IT.
--- IT IS HIGHLY RECOMMENDED TO UPDATE TO THE LATEST STABLE VERSION.
-
 -- ┌────────────────────┐
 -- │ Welcome to MiniMax │
 -- └────────────────────┘
@@ -56,8 +52,8 @@
 -- installed plugins is recorded in the lockfile named 'nvim-pack-lock.json'.
 -- Example usage:
 -- - `vim.pack.add({ ... })` - use inside config to add one or more plugins.
--- - `:lua vim.pack.update()` - update all plugins; execute `:write` to confirm.
--- - `:lua vim.pack.del({ ... })` - delete specific plugins.
+-- - `:packupdate` - update all plugins; execute `:write` to confirm.
+-- - `:packdel {name}` - delete plugin `{name}`.
 --
 -- See also:
 -- - `:h vim.pack-examples` - how to use it

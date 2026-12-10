@@ -52,9 +52,10 @@ now_if_args(function()
   -- for the installation to finish before opening a file for added language(s).
   local languages = {
     -- These are already pre-installed with Neovim. Used as an example.
+    'diff',
     'lua',
-    'vimdoc',
     'markdown',
+    'vimdoc',
     'c',
     'cpp',
     'rust',
