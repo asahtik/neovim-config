@@ -288,6 +288,8 @@ nmap_leader('vL', '<Cmd>lua MiniVisits.remove_label()<CR>',       'Remove label'
 -- stylua: ignore end
 
 -- custom mappings
+vim.keymap.set('n', '<Esc>', '<Esc><Cmd>lua vim.api.nvim_buf_clear_namespace(0, vim.api.nvim_create_namespace("nvim.multicursor"), 0, -1)<CR>', { desc = 'Clear multicursors' })
+
 nmap_leader("gp", "`[v`]", "Select pasted text")
 xmap_leader("P", '"_dp', "Paste without overwriting default register")
 xmap_leader("D", '"_d', "Delete without overwriting default register")
